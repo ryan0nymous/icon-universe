@@ -1,0 +1,25 @@
+# Never commit
+.claude/
+CLAUDE.md
+.env*
+node_modules/
+dist/
+build/
+__pycache__/
+.pytest_cache/
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+
+# Downloaded data and generated output
+collections/
+data/
+v2_data/
+killer_data/
+word_data/
+PDF/
+scratch/
+TKIAI/
+temp_*.pdf
+custom icons/
